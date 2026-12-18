@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a recent B.Tech graduate in discipline CSE(AIML).<br>I have a keen interest in AI, ML, and Data Analytics.<br>I am currently interested in Data Analytics and Data Scientist tech stack knowledge, like <br>Python, SQL, Statistics, and more.<br>I have completed the AI Internship (ML focused) at Flyrank AI, where i have build the **"Applied Search Intelligence: Google Search Ranking Discoverability"** reproducible pipeline based on SEO domain.
+I am a recent B.Tech graduate in discipline CSE(AIML).<br>I have a keen interest in AI, ML, and Data Analytics.<br>I am currently interested in Data Analytics and Data Scientist tech stack knowledge, like <br>Python, SQL, Statistics, and more.<br>I have completed the AI Internship (ML focused) at Flyrank AI, where I have build the **"Applied Search Intelligence: Google Search Ranking Discoverability"** reproducible pipeline based on SEO domain.
 I have interest in other fields too, and would love to learn and research in areas like Biocomputing, and AI - driven Cybersecurity in the future.
 
 
